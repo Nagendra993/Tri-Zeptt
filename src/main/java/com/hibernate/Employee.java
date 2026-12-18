@@ -1,6 +1,6 @@
 package com.hibernate;
 
-//Pojo or Model or Entity
+
 
 
 
